@@ -1,0 +1,16 @@
+name: Schedule Probe
+
+on:
+  schedule:
+    # December 15 at 11:46 UTC (19:46 China time).
+    - cron: "46 11 15 12 *"
+
+permissions: {}
+
+jobs:
+  timestamp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Print UTC timestamp
+        run: date -u +%FT%TZ
