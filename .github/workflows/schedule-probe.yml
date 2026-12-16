@@ -1,6 +1,7 @@
 name: Schedule Probe
 
 on:
+  workflow_dispatch:
   schedule:
     # December 15 at 11:46 UTC (19:46 China time).
     - cron: "46 11 15 12 *"
